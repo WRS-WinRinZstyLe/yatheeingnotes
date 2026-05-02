@@ -14,8 +14,6 @@
             margin: 0;
             font-family: Arial, sans-serif; 
         }
-
-        /* 하얀 사각형 스타일 */
         .white-box {
             background-color: #faf9ed; 
             padding: 40px;
